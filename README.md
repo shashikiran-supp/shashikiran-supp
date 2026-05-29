@@ -1,5 +1,5 @@
 ## Hi there 👋
-this is developer shashikiran
+this is shashi prompt engineer 
 <!--
 **shashikiran-supp/shashikiran-supp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
